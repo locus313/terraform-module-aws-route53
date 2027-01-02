@@ -107,3 +107,8 @@ There is no committed `CHANGELOG.md` — the [release workflow](.github/workflow
 5. **Editing the generated API reference table in README.md** — it's overwritten by `terraform-docs` on the next PR; edit variable/output descriptions in `.tf` files instead.
 6. **Cross-variable references in `validation` blocks** — `versions.tf` allows Terraform 1.0 (CI validates with 1.0.0); a validation may only reference its own variable.
 7. **Real customer/domain names in examples** — use `example.com` subdomains in README, tests and `example/`. See [CODING_STANDARDS.md](CODING_STANDARDS.md).
+
+## Shared skills
+
+Source: `@url:https://github.com/mattpocock/skills`.
+In Hermes, call `skill_view` for matching work: `writing-for-agents` (agent docs), `codebase-design` (modules/interfaces), `domain-modeling` (domain models/ADRs), `pr` (PR bodies). No slash commands needed; profile skills update weekly.
